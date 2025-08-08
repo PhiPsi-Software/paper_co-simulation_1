@@ -1,0 +1,1 @@
+Codes for the paper 'Structural Design for Post-Assembly Magnetization of Low-Speed High-Torque PMSM in Consideration of Eddy Current Effect'.
